@@ -7,10 +7,15 @@ This assignment uses Landsat 8 satellite imagery to visualize the burn scars fro
 
 ## Repository Structure
 ```
-eds220-hwk4
-│   README.md                                # Overview of the repository
-│   hwk4-task2-false-color-LATIMER.ipynb     # Jupyter notebook with analysis
+eaton-palisades-fires-analysis
+│   README.md                        # Overview of the repository
 │   .gitignore
+│
+├── notebooks
+│   ├── false-color-image.ipynb      # False color imagery of the fire scars
+│   └── land-cover-stats.ipynb       # Land cover statistics within the fire perimeters
+│
+└── data                             # Not tracked by git; see Data section
 ```
 
 ## Data
